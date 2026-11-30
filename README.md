@@ -39,28 +39,7 @@ Application Windows Forms (.NET 6) pour calculer rapidement les dimensions princ
 - SDK .NET 6
 - Visual Studio 2026 (ou version compatible WinForms)
 
-### Exécution depuis Visual Studio
-
-1. Ouvrir la solution `NGC.sln`
-2. Définir `Escalier_Helicoidal.csproj` comme projet de démarrage
-3. Lancer en **Debug** (`F5`) ou sans débogage (`Ctrl+F5`)
-
-### Build en ligne de commande
-
-```powershell
-dotnet restore
-dotnet build .\NGC.sln -c Release
-```
-
-## 📁 Format de données
-
-L’application lit/écrit des fichiers `*.EH` contenant les valeurs de saisie (une valeur par ligne).
-
 ## 📝 Notes
 
 - L’interface de l’application est en français.
 - Le titre affiché dans l’application est : **"Escalier Hélicoïdal, calculs v1.7"**.
-
-## 👤 Crédit
-
-D’après l’interface : *"par Romu pour STECO Ind. en septembre 2023"*.
