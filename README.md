@@ -1,6 +1,6 @@
 # Escalier Hélicoïdal
 
-![Capture d'écran de l'application](<Capture d'écran 2026-11-30 072205.png>)
+![Capture d'écran de l'application](<EscalierH>)
 
 Application Windows Forms (.NET 6) pour calculer rapidement les dimensions principales d’un escalier hélicoïdal.
 
